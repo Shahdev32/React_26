@@ -1,0 +1,24 @@
+.list-group-item {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  background-color: white;
+  list-style: none;
+}
+
+.kg-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+.kg-span {
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+}
+
+.button {
+  float:right
+}
